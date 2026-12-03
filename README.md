@@ -6,6 +6,8 @@
 
 [**Probar la versión web**](https://irisdrift.netlify.app/).
 
+[**Descargar el zip para Windows**](https://github.com/IrisApps/Iris-Drift/releases/download/Iris/iris_drift.zip)
+
 Iris Drift es una aplicación de relajación multiplataforma desarrollada con Flutter y Dart. Crea pequeños círculos luminosos de distintos colores y personaliza cómo se comportan para crear una experiencia visual a tu gusto.
 
 ## Funcionalidades
@@ -22,4 +24,4 @@ Iris Drift es una aplicación de relajación multiplataforma desarrollada con Fl
 
 - **Dart**
 
-- **Plataformas:** Web y Android
+- **Plataformas:** Web, Windows y Android
